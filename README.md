@@ -1,10 +1,7 @@
 <div align="center">
 
   <a href="https://laracastillejo.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="banner-dark.webp">
-      <img src="banner-light.webp" width="100%" alt="transforming ideas into reality.">
-    </picture>
+    <img src="banner-light.webp" width="100%" alt="transforming ideas into reality.">
   </a>
 
   <br>
